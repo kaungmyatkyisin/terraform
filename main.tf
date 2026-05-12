@@ -1,7 +1,3 @@
-# ၁။ Provider သတ်မှတ်ခြင်း (Terraform တွင် မဖြစ်မနေ လိုအပ်ပါသည်)
-provider "aws" {
-  region = "ap-southeast-1"
-}
 
 # ==========================================
 # ၁။ Workload VPC
